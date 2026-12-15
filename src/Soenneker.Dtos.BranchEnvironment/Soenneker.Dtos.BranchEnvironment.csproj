@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.275" />
-        <PackageReference Include="Soenneker.Enums.GitBranches" Version="11.0.109" />
+        <PackageReference Include="Soenneker.Enums.DeployEnvironment" Version="11.0.276" />
+        <PackageReference Include="Soenneker.Enums.GitBranches" Version="11.0.110" />
     </ItemGroup>
 </Project>
